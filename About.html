@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Tea Shop</title>
+    <link rel="stylesheet" href="style.css"> <!-- Link your stylesheet -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="scripts.js"></script>
+</head>
+<body>
+
+<!-- Navigation (if needed) -->
+<nav class="navbar">
+    <div class="inner-width">
+        <div class="navbar-menu">
+            <a href="AlphaIndex.html" class="link">Home</a>
+            <a href="About.html" class="link">About</a>
+            <a href="Product.html" class="link">Products</a>
+            <a href="#" class="logo" style="margin-left: 25px;"><img src="Images/Teapot.png" alt="Teapot"></a>
+            <a href="Login.html" class="link">Login</a>
+            <a href="#" class="link">Contact us!</a>
+            <a href="Cart.html" class="link">Cart</a>
+            <script>
+                document.addEventListener("DOMContentLoaded", function() {
+                    const contactButton = document.querySelector(".navbar .link:nth-child(6)");
+                    contactButton.addEventListener("click", function(event) {
+                        event.preventDefault();
+                        const targetPage = "AlphaIndex.html"; // Change this to the correct page name
+                        const targetSection = "contact"; // Change this to the correct section ID on the AlphaIndex page
+                        window.location.href = `${targetPage}#${targetSection}`;
+                    });
+                });
+            </script>
+        </div>
+    </div>
+</nav>
+</body>
+<section id="about">
+    <div class="container">
+        <h1>A warm welcome!</h1>
+        <p>
+            Welcome to Tranquil Brews, a haven for tea enthusiasts seeking a blend of tradition, innovation, and unparalleled quality. Our journey began with a passion for the art of tea-making and a commitment to delivering an exceptional tea-drinking experience.
+            At Tranquil Brews, our mission is to create a space where tea becomes not just a beverage but a lifestyle—a source of comfort, wellness, and connection. We are driven by values of authenticity, sustainability, and community engagement. Our commitment to quality extends from the tea leaves we source to the service we provide
+            What sets us apart is our dedication to curating a diverse range of premium teas, sourced directly from renowned tea estates worldwide. Our collection showcases the rich tapestry of flavors, from rare single-origin teas to thoughtfully crafted blends that cater to various palates and preferences.
+
+            In the delicate dance of leaves unfurling within the confines of a teapot, one discovers not just a beverage but a cultural tapestry woven through centuries. The journey of tea transcends geographical boundaries, offering a passport to diverse landscapes and traditions. From the misty mountains of China to the serene plantations of Darjeeling, each sip narrates a story of craftsmanship and dedication. The aromatic symphony of chamomile, the robust notes of black tea, and the subtle sweetness of green tea create a symphony of flavors that cater to every palate.
+        </p>
+    </div>
+</section>
+
+<!-- About Scroll Section -->
+<section id="aboutscroll1">
+    <div class="container">
+
+    </div>
+</section>
+
+<!-- About Second Section -->
+<section id="aboutsecond">
+    <div class="container">
+        <h1>Our history</h1>
+        <p>
+            Established in 1945, Tranquil Brews emerged from a shared love for the art of tea and a profound respect for its cultural significance. The journey began with a small, cozy space where tea enthusiasts could gather, share stories, and explore the diverse world of tea. Over the years, Tranquil Brews has evolved into a hub for those seeking a respite from the hectic pace of modern life—a place where the simple act of enjoying a cup of tea becomes a cherished ritual.
+            We take pride in our ethical sourcing practices, working directly with farmers to ensure fair compensation and sustainable farming methods. This commitment not only supports local communities but also guarantees the freshest and most flavorful teas for our customers.
+            Choose Tranquil Brews for an unparalleled journey through the world of tea. From the moment the tea leaves are plucked to the brewing process in your cup, every step is infused with passion and expertise. We invite you to savor the Tranquil Brews experience, where each cup tells a story and every sip is a moment of serenity.
+        </p>
+    </div>
+</section>
+<footer class="footer">
+    <div class="row">
+        <div class="cl">
+            <div class="copyright">
+                <b>Made by Louis Khoo Xun Fu 20084695</b>
+                <br>
+                <h4>Visit us here!</h4>
+                <a href="" class="logo" style="margin-right: 3px;"><img src="Images/footerFacebook.png" alt="FaceBookIcon" width="50" height="50"></a>
+                <a href="https://www.instagram.com/tranquilbrews/" class="logo" style="margin-right: 1px;"><img src="Images/footerInstagram.png" alt="InstagramIcon" width="50" height="50"></a>
+                <a href="https://www.youtube.com/@TranquilBrews " class="logo" style="margin-right: 1px;"><img src="Images/footerYoutube.png" alt="YoutubeIcon" width="55" height="55 "></a>
+                <h5>First created: 25th November</h5>
+                <h5 id="lastUpdated"></h5>
+                <script>
+                    function displayLastUpdatedDate() {
+                        const currentDate = new Date();
+                        const lastUpdatedElement = document.getElementById("lastUpdated");
+
+                        // Format the date and time
+                        const formattedDate = currentDate.toLocaleString(); // You can adjust the format as needed
+
+                        // Display the current date and time as Last Updated
+                        lastUpdatedElement.textContent = `Last Updated: ${formattedDate}`;
+                    }
+
+                    // Call the function when the page loads
+                    window.onload = function () {
+                        displayLastUpdatedDate();
+                    };
+                </script>
+                <h5>©2023 Louis Khoo,All rights reserved. </h5>
+
+            </div>
+        </div>
+        <div class="cl">
+            <div class="address"><b>Sunway College, 2, Jalan Universiti, Bandar Sunway</b><br> <b>47500</b> <br><b>PJ,Selangor</b></div>
+        </div>
+    </div>
+</footer>
+
+

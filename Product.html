@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <title>Products</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="scripts.js"></script>
+</head>
+<nav class="navbar">
+    <div class="inner-width">
+        <div class="navbar-menu">
+            <a href="AlphaIndex.html" class="link">Home</a>
+            <a href="About.html" class="link">About</a>
+            <a href="Product.html" class="link">Products</a>
+            <a href="#" class="logo" style="margin-left: 25px;"><img src="Images/Teapot.png" alt="Teapot"></a>
+            <a href="Login.html" class="link">Login</a>
+            <a href="AlphaIndex.html" class="link">Contact us!</a>
+            <a href="Cart.html" class="link">Cart</a>
+            <script>
+                document.addEventListener("DOMContentLoaded", function() {
+                    const contactButton = document.querySelector(".navbar .link:nth-child(6)");
+                    contactButton.addEventListener("click", function(event) {
+                        event.preventDefault();
+                        const targetPage = "AlphaIndex.html"; // Change this to the correct page name
+                        const targetSection = "contact"; // Change this to the correct section ID on the AlphaIndex page
+                        window.location.href = `${targetPage}#${targetSection}`;
+                    });
+                });
+            </script>
+        </div>
+    </div>
+</nav>
+<br>
+<br>
+<br>
+<br>
+
+<section id="product-grid">
+    <div class="product-grid">
+        <div class="grid-item">
+            <img src="Images/AceOfHearts.jpg" alt="Red Tea">
+            <h3>Green Tea</h3>
+            <p>Refreshing red tea to start your day.</p>
+            <span>$5.99</span>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="grid-item">
+            <img src="Images/BlackTea.jpg" alt="Black Tea">
+            <h3>Black Tea</h3>
+            <p>Spiced black tea for a cozy evening.</p>
+            <span>$6.99</span>
+            <button>Add to Cart</button>
+        </div>
+        <div class="grid-item">
+            <img src="Images/WhiteTea.jpg" alt="White Tea">
+            <h3>White Tea</h3>
+            <p>Refreshing herbal blend for calm moments.</p>
+            <span>$4.99</span>
+            <button>Add to Cart</button>
+        </div>
+        <div class="grid-item">
+            <img src="Images/Alexandria.jpg" alt="Alexandria Tea">
+            <h3>Alexandria Tea</h3>
+            <p>A dreamy reminder of Arabian nights.</p>
+            <span>$8.99</span>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="grid-item">
+            <img src="Images/AlishanTea.jpg" alt="Alishan Tea">
+            <h3>Alishan Tea</h3>
+            <p>A milky chinese Oolong tea from the province of Formosa.</p>
+            <span>$7.99</span>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="grid-item">
+            <img src="Images/AmiThe.jpg" alt="Ami ThÉ">
+            <h3>Ace Of Hearts</h3>
+            <p>A smooth malty note accented by safflower blossoms and tart orchard fruits.</p>
+            <span>$9.99</span>
+            <button>Add to Cart</button>
+        </div>
+        <div class="grid-item">
+            <img src="Images/BreakfastEarlGrey.jpg" alt="Breakfast Earl Grey">
+            <h3>Breakfast Earl Grey Tea</h3>
+            <p>High quality black tea infused with bergamot oil from the central plains of Africa.</p>
+            <span>$7.99</span>
+            <button>Add to Cart</button>
+        </div>
+        <div class="grid-item">
+            <img src="Images/BainDeRoses.jpg" alt="Bain De Rose">
+            <h3>Bain De Rose Tea</h3>
+            <p>A seasonal union of extraordinary roses and hints of vanilla.</p>
+            <span>$34.99</span>
+            <button>Add to Cart</button>
+        </div>
+        <div class="grid-item">
+            <img src="Images/CastletonTea.jpg" alt="Castleton Tea">
+            <h3>Castleton Tea</h3>
+            <p>A high altitude tea with profiles of white currants and green almonds.</p>
+            <span>$74.99</span>
+            <button>Add to Cart</button>
+        </div>
+        <div class="grid-item">
+            <img src="Images/ChocolateMintTea.jpg" alt="Chocolate Mint Tea">
+            <h3>Chocolate Mint Truffle Tea</h3>
+            <p>A dessert tea with soft notes of vanilla, rich chocolate and a hint of mint.</p>
+            <span>$12.50</span>
+            <button>Add to Cart</button>
+        </div>
+        <div class="grid-item">
+            <img src="Images/ChrysenthemumBlackToucha.jpg" alt="Chrysanthemum Black Toucha">
+            <h3>Chrysanthemum Black Toucha</h3>
+            <p>Pristine chrysanthemum blossoms that yield an infusion of floral sweetness.</p>
+            <span>$34.99</span>
+            <button>Add to Cart</button>
+        </div>
+        <div class="grid-item">
+            <img src="Images/MalaccaGold.jpg" alt="Malacca Gold">
+            <h3>Malacca Gold Standard Tea</h3>
+            <p>A delicate black tea with a light amber colour, rich in flavour and free from astringency.</p>
+            <span>$9.50</span>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="row">
+        <div class="cl">
+            <div class="copyright">
+                <b>Made by Louis Khoo Xun Fu 20084695</b>
+                <br>
+                <h4>Visit us here!</h4>
+                <a href="" class="logo" style="margin-right: 3px;"><img src="Images/footerFacebook.png" alt="FaceBookIcon" width="50" height="50"></a>
+                <a href="https://www.instagram.com/tranquilbrews/" class="logo" style="margin-right: 1px;"><img src="Images/footerInstagram.png" alt="InstagramIcon" width="50" height="50"></a>
+                <a href="https://www.youtube.com/@TranquilBrews " class="logo" style="margin-right: 1px;"><img src="Images/footerYoutube.png" alt="YoutubeIcon" width="55" height="55 "></a>
+                <h5>First created: 25th November</h5>
+                <h5 id="lastUpdated"></h5>
+                <script>
+                    function displayLastUpdatedDate() {
+                        const currentDate = new Date();
+                        const lastUpdatedElement = document.getElementById("lastUpdated");
+
+                        // Format the date and time
+                        const formattedDate = currentDate.toLocaleString(); // You can adjust the format as needed
+
+                        // Display the current date and time as Last Updated
+                        lastUpdatedElement.textContent = `Last Updated: ${formattedDate}`;
+                    }
+
+                    // Call the function when the page loads
+                    window.onload = function () {
+                        displayLastUpdatedDate();
+                    };
+                </script>
+                <h5>©2023 Louis Khoo,All rights reserved. </h5>
+
+            </div>
+        </div>
+        <div class="cl">
+            <div class="address"><b>Sunway College, 2, Jalan Universiti, Bandar Sunway</b><br> <b>47500</b> <br><b>PJ,Selangor</b></div>
+        </div>
+    </div>
+</footer>
+

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tranquil Brews</title>
+  <link rel="stylesheet" href="style.css"> <!-- Link your stylesheet -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="scripts.js"></script>
+</head>
+<body>
+<nav class="navbar">
+  <div class="inner-width">
+    <div class="navbar-menu">
+      <a href="AlphaIndex.html" class="link">Home</a>
+      <a href="About.html" class="link">About</a>
+      <a href="Product.html" class="link">Products</a>
+      <a href="#" class="logo" style="margin-left: 25px;"><img src="Images/Teapot.png" alt="Teapot"></a>
+      <a href="Login.html" class="link">Login</a>
+      <a href="" class="link">Contact us!</a>
+      <a href="Cart.html" class="link">Cart</a>
+    </div>
+  </div>
+</nav>
+
+<section id="home">
+  <div class="inner-width">
+    <div class="content">
+      <h1>Tranquil Brews</h1>
+      <p>Your tea journey begins here!</p>
+      <a href="Product.html" class="button-link">Buy Now</a>
+    </div>
+  </div>
+</section>
+<section id="foreword">
+  <div class="container">
+    <h1>Foreword</h1>
+    <p>Delve into the world of tea for a multitude of reasons that tantalize the senses and nourish the soul. Beyond the comforting ritual, tea presents a wellness elixir abundant with antioxidants that invigorate the body and promote good health. Its gentle infusion offers not just a delightful flavor but a mental clarity that sharpens focus and enhances alertness throughout the day. Embrace a calming embrace in every cup, providing a moment of solace and relaxation amidst life's bustling pace.But tea is not merely a potion for the body; it is an elixir for the soul. Beyond its physical benefits, tea offers a refuge for introspection, a sanctuary where thoughts can steep and ideas can blossom. The ritualistic pouring of hot water over leaves mirrors the gentle flow of time, reminding us to be present, to appreciate the simple pleasures that unfold in each passing moment.
+      So, as you embark on your own odyssey into the world of tea, may this collection serve as a guide, a companion that leads you through the aromatic landscapes and serene moments that tea graciously offers. May every cup be a celebration of life, a symphony of flavors and aromas that awaken the senses and nourish the soul. Welcome to a world where each teapot holds not just a beverage but a universe waiting to be explored.</p>
+    <button onclick="window.location.href='About.html'">Learn more</button>
+  </div>x
+</section>
+
+<section id="alphaindexproduct">
+  <span class="gold_bg">All Time Bestsellers!</span>
+  <div class="flip-card">
+    <div class="flip-card-inner">
+      <div class="flip-card-front">
+        <img src="Images/AceOfHearts.jpg" alt="AOHTea" style="width:195px;height:195px;">
+      </div>
+      <div class="flip-card-back">
+        <h3>Ace Of Hearts Tea</h3>
+        <br>
+        <h6><a href="Product.html" title="Go to Ace Of Hearts Tea Product page">Click here for more information</a></h6>
+        <button>Add to cart</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="flip-card">
+    <div class="flip-card-inner">
+      <div class="flip-card-front">
+        <img src="Images/WhiteTea.jpg" alt="WhiteTea" style="width:195px;height:195px;">
+      </div>
+      <div class="flip-card-back">
+        <h3>White Tea</h3>
+        <br>
+        <h6><a href="Product.html" title="Go to White Tea Product page">Click here for more information</a></h6>
+        <br>
+        <button>Add to cart</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="flip-card">
+    <div class="flip-card-inner">
+      <div class="flip-card-front">
+        <img src="Images/BlackTea.jpg" alt="BlackTea" style="width:195px;height:195px;">
+      </div>
+      <div class="flip-card-back">
+        <h3>Black Tea</h3>
+        <br>
+        <h6><a href="Product.html" title="Go to Black Tea Product page">Click here for more information</a></h6>
+        <br>
+        <button>Add to cart</button>
+      </div>
+    </div>
+  </div>
+  </section>
+
+<section id="contact">
+  <div class="contact">
+    <h1>Contact us!</h1>
+    <div class="container-items">
+      <div class="items">
+        <div class="item">
+          <input type="text" id="name" placeholder="Your Name">
+          <br>
+          <span id="nameError" class="error"></span>
+        </div>
+        <div class="item">
+          <input type="text" id="email" placeholder="Your Email">
+          <br>
+          <span id="emailError" class="error"></span>
+        </div>
+        <div class="item">
+          <textarea id="message" placeholder="Message us!"></textarea>
+          <span id="messageError" class="error"></span>
+          <a href="#" class="button"><button onclick="validateForm()">Send</button></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="row">
+    <div class="cl">
+      <div class="copyright">
+        <b>Made by Louis Khoo Xun Fu 20084695</b>
+        <br>
+        <h4>Visit us here!</h4>
+        <a href="" class="logo" style="margin-right: 3px;"><img src="Images/footerFacebook.png" alt="FaceBookIcon" width="50" height="50"></a>
+        <a href="https://www.instagram.com/tranquilbrews/" class="logo" style="margin-right: 1px;"><img src="Images/footerInstagram.png" alt="InstagramIcon" width="50" height="50"></a>
+        <a href="https://www.youtube.com/@TranquilBrews " class="logo" style="margin-right: 1px;"><img src="Images/footerYoutube.png" alt="YoutubeIcon" width="55" height="55 "></a>
+        <h5>First created: 25th November</h5>
+        <h5 id="lastUpdated"></h5>
+        <script>
+          function displayLastUpdatedDate() {
+            const currentDate = new Date();
+            const lastUpdatedElement = document.getElementById("lastUpdated");
+
+            // Format the date and time
+            const formattedDate = currentDate.toLocaleString(); // You can adjust the format as needed
+
+            // Display the current date and time as Last Updated
+            lastUpdatedElement.textContent = `Last Updated: ${formattedDate}`;
+          }
+
+          // Call the function when the page loads
+          window.onload = function () {
+            displayLastUpdatedDate();
+          };
+        </script>
+        <h5>©2023 Louis Khoo,All rights reserved. </h5>
+
+      </div>
+    </div>
+    <div class="cl">
+      <div class="address"><b>Sunway College, 2, Jalan Universiti, Bandar Sunway</b><br> <b>47500</b> <br><b>PJ,Selangor</b></div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    const contactButton = document.querySelector(".navbar .link:nth-child(6)"); // Select the "Contact us" button in the header
+    const contactSection = document.getElementById("contact");
+
+    contactButton.addEventListener("click", function(event) {
+      event.preventDefault(); // Prevent the default behavior of the button (link following)
+      contactSection.scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+  function validateForm() {
+    // Clear previous error messages
+    clearErrors();
+
+    // Get form inputs
+    const name = document.getElementById('name').value;
+    const email = document.getElementById('email').value;
+    const message = document.getElementById('message').value;
+
+    // Simple validation
+    if (name === '') {
+      document.getElementById('nameError').innerText = 'Name is required';
+    }
+
+    if (email === '') {
+      document.getElementById('emailError').innerText = 'Email is required';
+    } else if (!isValidEmail(email)) {
+      document.getElementById('emailError').innerText = 'Invalid email format';
+    }
+
+    if (message === '') {
+      document.getElementById('messageError').innerText = 'Message is required';
+    }
+
+    // Submit the form if there are no errors (you can replace this with your own logic)
+    if (name !== '' && email !== '' && isValidEmail(email) && message !== '') {
+      alert('Form submitted successfully!');
+
+    }
+  }
+
+  function clearErrors() {
+    // Clear all error messages
+    document.getElementById('nameError').innerText = '';
+    document.getElementById('emailError').innerText = '';
+    document.getElementById('messageError').innerText = '';
+  }
+
+  function isValidEmail(email) {
+    // Simple email validation using a regular expression
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    return emailRegex.test(email);
+  }
+</script>
+
+
+
+

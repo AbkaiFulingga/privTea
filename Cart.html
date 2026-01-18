@@ -1,0 +1,38 @@
+<footer class="footer">
+    <div class="row">
+        <div class="cl">
+            <div class="copyright">
+                <b>Made by Louis Khoo Xun Fu 20084695</b>
+                <br>
+                <h4>Visit us here!</h4>
+                <a href="" class="logo" style="margin-right: 3px;"><img src="Images/footerFacebook.png" alt="FaceBookIcon" width="50" height="50"></a>
+                <a href="https://www.instagram.com/tranquilbrews/" class="logo" style="margin-right: 1px;"><img src="Images/footerInstagram.png" alt="InstagramIcon" width="50" height="50"></a>
+                <a href="https://www.youtube.com/@TranquilBrews " class="logo" style="margin-right: 1px;"><img src="Images/footerYoutube.png" alt="YoutubeIcon" width="55" height="55 "></a>
+                <h5>First created: 25th November</h5>
+                <h5 id="lastUpdated"></h5>
+                <script>
+                    function displayLastUpdatedDate() {
+                        const currentDate = new Date();
+                        const lastUpdatedElement = document.getElementById("lastUpdated");
+
+                        // Format the date and time
+                        const formattedDate = currentDate.toLocaleString(); // You can adjust the format as needed
+
+                        // Display the current date and time as Last Updated
+                        lastUpdatedElement.textContent = `Last Updated: ${formattedDate}`;
+                    }
+
+                    // Call the function when the page loads
+                    window.onload = function () {
+                        displayLastUpdatedDate();
+                    };
+                </script>
+                <h5>©2023 Louis Khoo,All rights reserved. </h5>
+
+            </div>
+        </div>
+        <div class="cl">
+            <div class="address"><b>Sunway College, 2, Jalan Universiti, Bandar Sunway</b><br> <b>47500</b> <br><b>PJ,Selangor</b></div>
+        </div>
+    </div>
+</footer>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up Page</title>
+  <link rel="stylesheet" href="signup.css"> <!-- Link your stylesheet -->
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+  <script src="scripts.js"></script>
+</head>
+<body>
+
+<!-- Navigation (if needed) -->
+<nav class="navbar">
+  <div class="inner-width">
+    <div class="navbar-menu">
+      <a href="AlphaIndex.html" class="link">Home</a>
+      <a href="About.html" class="link">About</a>
+      <a href="Product.html" class="link">Products</a>
+      <a href="#" class="logo" style="margin-left: 25px;"><img src="Images/Teapot.png" alt="Teapot"></a>
+      <a href="Login.html" class="link">Login</a>
+      <a href="#" class="link">Contact us!</a>
+      <a href="Cart.html" class="link">Cart</a>
+      <script>
+        document.addEventListener("DOMContentLoaded", function() {
+          const contactButton = document.querySelector(".navbar .link:nth-child(6)");
+          contactButton.addEventListener("click", function(event) {
+            event.preventDefault();
+            const targetPage = "AlphaIndex.html"; // Change this to the correct page name
+            const targetSection = "contact"; // Change this to the correct section ID on the AlphaIndex page
+            window.location.href = `${targetPage}#${targetSection}`;
+          });
+        });
+      </script>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+  <form id="loginForm">
+    <h2>Sign up</h2>
+    <label for="Email">Email:</label>
+    <input type="text" id="Email" name="Email" required>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required>
+    <button type="submit">Login</button>
+  </form>
+  <div class="signup-link">
+    <p>Want to log in? <a href="Login.html" id="loginLink">Log in</a></p>
+  </div>
+
+  <form id="signupForm" class="hidden">
+    <h2>Sign Up</h2>
+    <label for="newEmail">Email:</label>
+    <input type="text" id="newEmail" name="newEmail" required>
+
+    <label for="newPassword">Password:</label>
+    <input type="password" id="newPassword" name="newPassword" required>
+
+    <button type="submit">Sign Up</button>
+  </form>
+</div>
+
+<script>
+  $(document).ready(function () {
+    // Sign up form submission
+    $("#signupForm").submit(function (event) {
+      event.preventDefault();
+      const newEmail = $("#newEmail").val();
+      const newPassword = $("#newPassword").val();
+
+      // Validate email format for the newEmail
+      if (!isValidEmail(newEmail)) {
+        alert("Invalid email format. Please use a valid email address.");
+        return;
+      }
+
+      // Hash the password (you may want to use a more secure hashing method in a real application)
+      const hashedPassword = hashPassword(newPassword);
+
+      // Perform sign-up logic with the validated newEmail and hashed password
+      alert(`Signed up with email: ${newEmail} and hashed password: ${hashedPassword}`);
+    });
+
+    // Login form submission
+    $("#loginForm").submit(function (event) {
+      event.preventDefault();
+      const email = $("#Email").val();
+      const password = $("#password").val();
+
+      // Validate email format for the email
+      if (!isValidEmail(email)) {
+        alert("Invalid email format. Please use a valid email address.");
+        return;
+      }
+
+      // Hash the password for comparison (in a real application, you'd compare with the stored hashed password)
+      const hashedPassword = hashPassword(password);
+
+      // Perform login logic with the validated email and hashed password
+      alert(`Logged in with email: ${email} and hashed password: ${hashedPassword}`);
+    });
+
+    // Function to check if the email address is in a valid format
+    function isValidEmail(email) {
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      return emailRegex.test(email);
+    }
+
+    // Function to hash the password (in a real application, you'd use a more secure hashing method)
+    function hashPassword(password) {
+      // For simplicity, this example uses a basic hashing method
+      // In a real application, use a secure hashing library or API
+      return btoa(password);
+    }
+
+    // Toggle between login and sign up forms
+    $("#signupLink").click(function (event) {
+      event.preventDefault();
+      $("#loginForm").toggle();
+      $("#signupForm").toggle();
+    });
+  });
+</script>
+
+</body>
+</html>
